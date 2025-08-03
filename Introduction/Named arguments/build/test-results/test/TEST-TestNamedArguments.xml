@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TestNamedArguments" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-08-03T14:33:37.626Z" hostname="Mac-1B678" time="0.015">
+  <properties/>
+  <testcase name="testJoinToString" classname="TestNamedArguments" time="0.015"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
